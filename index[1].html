@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Seguridad de Red - Evelyn Córdova</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      padding: 0;
+      background: radial-gradient(circle at top, #001f3f, #000);
+      color: #fff;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+
+    h1 {
+      font-size: 2.8em;
+      margin-bottom: 10px;
+      text-shadow: 0 0 10px #0ff;
+      animation: pulse 2s infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% { text-shadow: 0 0 10px #0ff; }
+      50% { text-shadow: 0 0 25px #00ffff; }
+    }
+
+    p {
+      font-size: 1.1em;
+      margin-bottom: 30px;
+      opacity: 0.8;
+    }
+
+    .buttons {
+      display: flex;
+      gap: 20px;
+    }
+
+    a.button {
+      text-decoration: none;
+      background: linear-gradient(90deg, #007bff, #00ffff);
+      color: #000;
+      padding: 15px 30px;
+      border-radius: 30px;
+      font-weight: bold;
+      letter-spacing: 1px;
+      box-shadow: 0 0 15px #00ffff88;
+      transition: all 0.3s ease;
+    }
+
+    a.button:hover {
+      transform: scale(1.1);
+      box-shadow: 0 0 25px #00ffffcc;
+    }
+
+    footer {
+      position: absolute;
+      bottom: 15px;
+      font-size: 0.9em;
+      opacity: 0.7;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Seguridad de Red</h1>
+  <p>Proyecto académico de Evelyn Córdova</p>
+
+  <div class="buttons">
+    <a class="button" href="Seguridad-de-Red.pdf" target="_blank">📊 Ver Presentación</a>
+    <a class="button" href="https://edu.delightex.com/BDH-WGG" target="_blank">🎮 Ver Prototipo de Tesis</a>
+  </div>
+
+  <footer>© 2025 - Universidad Técnica de Machala | Pedagogía en Informática</footer>
+
+</body>
+</html>
